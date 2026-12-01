@@ -550,3 +550,29 @@ button {
     flex-shrink: 0;
   }
 }
+/* MASAÜSTÜ: Fare yaklaşınca açılan gizli menü */
+@media (min-width: 901px) {
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    transform: translateY(calc(-100% + 14px));
+    transition: transform 0.45s ease;
+    z-index: 9999;
+  }
+
+  .site-header:hover {
+    transform: translateY(0);
+  }
+}
+
+/* MOBİL: Menü sabit kalmasın, sayfayla birlikte aksın */
+@media (max-width: 900px) {
+  .site-header {
+    position: relative !important;
+    top: auto !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
