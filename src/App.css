@@ -497,9 +497,13 @@ button {
   }
 
   .site-header {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
     width: 100%;
-    min-height: auto;
-    padding: 14px 5%;
+    z-index: 10;
   }
 
   .main-nav {
