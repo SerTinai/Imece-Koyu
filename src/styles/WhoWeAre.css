@@ -1,0 +1,195 @@
+
+.who-we-are {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 100px 6%;
+  color: #f3f5ed;
+  background:
+    radial-gradient(ellipse at 10% 20%, rgba(91, 137, 76, 0.25), transparent 45%),
+    radial-gradient(ellipse at 90% 75%, rgba(30, 112, 119, 0.22), transparent 45%),
+    linear-gradient(135deg, #101e18, #172b25 55%, #101d24);
+}
+
+.who-background-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      rgba(5, 25, 18, 0.45),
+      rgba(5, 25, 25, 0.65)
+    ),
+    url('/images/who-we-are-background.webp');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 15%,
+    black 85%,
+    transparent
+  );
+}
+
+.who-container {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.who-heading {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.who-eyebrow {
+  color: #a8c58c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.who-heading h2 {
+  text-shadow:
+    0 0 12px rgba(115, 220, 160, 0.35),
+    0 0 30px rgba(0, 190, 180, 0.2);
+}
+
+.who-heading p {
+  color: #c0cfc2;
+  font-size: 16px;
+}
+
+.who-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.who-card {
+  box-shadow:
+    0 18px 50px rgba(0, 0, 0, 0.25),
+    0 0 25px rgba(0, 190, 150, 0.06);
+  overflow: hidden;
+  border: 1px solid rgba(190, 218, 185, 0.2);
+  border-radius: 22px;
+  background: linear-gradient(
+    145deg,
+    rgba(21, 55, 39, 0.88),
+    rgba(8, 29, 32, 0.94)
+);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.who-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(100, 220, 170, 0.75);
+  box-shadow: 0 18px 55px rgba(0, 190, 150, 0.13);
+}
+
+
+.who-info {
+  padding: 25px 28px 30px;
+}
+
+.who-info h3 {
+  margin: 0 0 9px;
+  color: #f1e9d5;
+  font-size: 25px;
+}
+
+.who-photo {
+  height: 360px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: #14251e;
+  border-bottom: 1px solid rgba(120, 220, 160, 0.35);
+}
+
+.who-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.who-role {
+  min-height: 25px;
+  margin: 0 0 22px;
+  color: #a9c39b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.who-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.who-socials a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  border: 1px solid rgba(100, 210, 175, 0.2);
+  border-radius: 10px;
+  color: #e2e9dd;
+  background: rgba(255, 255, 255, 0.035);
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.who-socials a:hover {
+  color: #fff;
+  border-color: rgba(100, 220, 170, 0.75);
+  background: rgba(0, 190, 150, 0.12);
+  box-shadow: 0 0 15px rgba(0, 220, 170, 0.15);
+  transform: translateX(5px);
+}
+
+.who-link-arrow {
+  color: #a9c98c;
+  font-size: 18px;
+}
+
+@media (max-width: 700px) {
+  .who-we-are {
+    padding: 70px 5%;
+  }
+
+  .who-cards {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .who-photo {
+    height: 340px;
+  }
+
+  .who-info {
+    padding: 22px;
+  }
+}
+.who-heading h2::after {
+  content: "";
+  display: block;
+  width: 85px;
+  height: 3px;
+  margin: 15px auto 0;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #83bd72, #35c9bd);
+  box-shadow: 0 0 12px rgba(53, 201, 189, 0.4);
+}

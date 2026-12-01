@@ -1,0 +1,233 @@
+﻿
+.activities-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 105px 8% 55px;
+  color: #f4e9ce;
+  overflow: hidden;
+  background:
+  linear-gradient(
+    rgba(5, 20, 10, 0.48),
+    rgba(5, 20, 10, 0.62)
+  ),
+  url('/images/activities-background.png') center / cover no-repeat;
+}
+
+.activities-content {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.activities-heading {
+  margin-bottom: 35px;
+}
+
+.activities-label {
+  display: inline-block;
+  position: relative;
+  margin-bottom: 12px;
+  color: #d9bd78;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.activities-label::before,
+.activities-label::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 65px;
+  height: 1px;
+  background: #b89b55;
+}
+
+.activities-label::before {
+  right: calc(100% + 18px);
+}
+
+.activities-label::after {
+  left: calc(100% + 18px);
+}
+
+.activities-content h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 0 0 22px;
+  color: #f5e5c1;
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 5vw, 72px);
+  font-weight: 600;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.55);
+}
+
+.activities-leaf {
+  color: #8bbd32;
+  font-size: 0.8em;
+}
+
+.activities-intro {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #f1eadb;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  line-height: 1.6;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  text-align: left;
+}
+
+.activity-card {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+  border-radius: 23px;
+  background: #17291a;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.4s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-5px);
+}
+
+.activity-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.activity-card:hover .activity-image {
+  transform: scale(1.04);
+}
+
+
+
+.activities-slogan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin: 35px auto 0;
+  color: #d9b76f;
+  font-family: cursive;
+  font-size: clamp(22px, 3vw, 39px);
+  font-style: italic;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.activities-slogan::before,
+.activities-slogan::after {
+  content: '';
+  width: 95px;
+  height: 1px;
+  background: #b89b55;
+}
+
+.activities-next {
+  position: absolute;
+  top: 46%;
+  right: 2.5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #e6d2a4;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  text-align: center;
+}
+
+.activities-down {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #d6bd80;
+  border-radius: 50%;
+  color: #fff4dc;
+  font-size: 42px;
+  line-height: 1;
+}
+
+.activities-next i {
+  width: 2px;
+  height: 65px;
+  background: linear-gradient(#d6bd80, transparent);
+}
+
+@media (max-width: 1100px) {
+  .activities-section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .activities-next {
+    display: none;
+  }
+
+
+}
+
+@media (max-width: 800px) {
+  .activities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .activities-section {
+    padding-top: 85px;
+  }
+}
+
+@media (max-width: 560px) {
+  .activities-section {
+    padding: 75px 6% 40px;
+  }
+
+  .activities-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .activity-card {
+    height: 190px;
+  }
+
+  .activities-intro {
+    font-size: 16px;
+  }
+
+  .activities-intro br {
+    display: none;
+  }
+
+  .activities-slogan {
+    gap: 10px;
+    font-size: 23px;
+  }
+
+  .activities-slogan::before,
+  .activities-slogan::after {
+    width: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .activity-card,
+  .activity-image {
+    transition: none;
+  }
+}

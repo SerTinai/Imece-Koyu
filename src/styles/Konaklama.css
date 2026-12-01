@@ -1,0 +1,353 @@
+.accommodation-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 105px 4.5% 35px;
+  overflow: hidden;
+  color: #f4e9ce;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(40, 76, 31, 0.5), transparent 48%),
+    linear-gradient(115deg, #07190d, #102817 60%, #07190d);
+}
+
+.accommodation-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 390px;
+}
+
+.accommodation-copy {
+  position: relative;
+  z-index: 2;
+  width: 52%;
+  padding: 15px 0 25px 2%;
+}
+
+.accommodation-title-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.accommodation-title-label span {
+  width: 22%;
+  height: 1px;
+  background: #b89b55;
+}
+
+.accommodation-title-label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  margin: 0 0 5px 105px;
+  color: #d9bd78;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+
+.accommodation-title-label span {
+  width: 55px;
+  height: 1px;
+  flex-shrink: 0;
+  background: #b89b55;
+}
+
+.accommodation-copy h2 {
+  margin: 0 0 25px 105px;
+  color: #f5e5c1;
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 5.5vw, 78px);
+  font-weight: 600;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.55);
+  position: relative;
+}
+
+.accommodation-copy > p {
+  color: #f1eadb;
+  font-family: Georgia, serif;
+  font-size: clamp(17px, 1.7vw, 24px);
+  line-height: 1.35;
+}
+
+.accommodation-copy > p strong {
+  color: #e4bd69;
+}
+
+.accommodation-hero-image {
+  position: absolute;
+  top: 0;
+  right: -4.5%;
+  width: 58%;
+  height: 100%;
+  background:
+    linear-gradient(90deg, #0b2011 0%, transparent 28%),
+    url('/images/konaklama-hero.jpg') center / cover no-repeat;
+  border-radius: 0 0 0 35px;
+}
+
+.accommodation-types {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.accommodation-types > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-right: 1px solid rgba(217, 189, 120, 0.3);
+}
+
+.accommodation-types > div:last-child {
+  border-right: 0;
+}
+
+.accommodation-types span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border: 2px solid #a6c75b;
+  border-radius: 50%;
+  color: #b8d66a;
+  font-size: 32px;
+  box-shadow:
+  0 0 8px rgba(166, 199, 91, 0.45),
+  0 0 20px rgba(166, 199, 91, 0.3),
+  inset 0 0 10px rgba(166, 199, 91, 0.12);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.accommodation-types p {
+  margin: 9px 0 0;
+  color: #f2e8d2;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.accommodation-lower {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 3.4fr) minmax(245px, 1fr);
+  gap: 18px;
+  margin-top: 15px;
+}
+
+.accommodation-options,
+.accommodation-benefits {
+  padding: 18px;
+  border: 1px solid rgba(218, 190, 119, 0.55);
+  border-radius: 25px;
+  background: rgba(9, 29, 15, 0.78);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.accommodation-options h3,
+.accommodation-benefits h3 {
+  margin: 0 0 14px;
+  color: #e9d5a4;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.accommodation-options h3 span,
+.accommodation-benefits h3 span {
+  margin-right: 8px;
+}
+
+.accommodation-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.accommodation-card {
+  aspect-ratio: 260 / 190;
+  height: auto;
+  overflow: hidden;
+  border: 1px solid #bba568;
+  border-radius: 17px;
+  background: #142b19;
+}
+
+.accommodation-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  transition: transform 0.5s ease;
+}
+
+.accommodation-card:hover img {
+  transform: scale(1.05);
+}
+
+.accommodation-benefits {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.accommodation-benefits ul {
+  display: grid;
+  gap: 12px;
+  margin: 8px 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.accommodation-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f0e6d1;
+  font-family: Georgia, serif;
+  font-size: 14px;
+}
+
+.accommodation-benefits li span {
+  color: #b7d66b;
+  font-size: 20px;
+}
+
+.accommodation-reserve {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 18px;
+  border: 1px solid #e4c77e;
+  border-radius: 30px;
+  color: #21180b;
+  background: linear-gradient(110deg, #f2d58c, #c99a43);
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgba(205, 157, 67, 0.25);
+}
+
+.accommodation-reserve span {
+  font-size: 22px;
+}
+
+.accommodation-slogan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin: 25px auto 0;
+  color: #d9b76f;
+  font-family: cursive;
+  font-size: clamp(22px, 2.8vw, 38px);
+  font-style: italic;
+  text-align: center;
+}
+
+.accommodation-slogan span {
+  width: 22%;
+  height: 1px;
+  background: #b89b55;
+}
+
+@media (max-width: 950px) {
+  .accommodation-section {
+    padding: 90px 5% 35px;
+  }
+
+  .accommodation-hero {
+    min-height: 440px;
+  }
+
+  .accommodation-copy {
+    width: 65%;
+  }
+
+  .accommodation-hero-image {
+    right: -5.5%;
+    width: 55%;
+    opacity: 0.65;
+  }
+
+  .accommodation-lower {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .accommodation-hero {
+    min-height: auto;
+    padding: 35px 0 20px;
+  }
+
+  .accommodation-copy {
+    width: 100%;
+    padding: 0;
+  }
+
+  .accommodation-hero-image {
+    inset: 0 -6%;
+    width: auto;
+    height: 100%;
+    opacity: 0.25;
+  }
+
+  .accommodation-eyebrow,
+  .accommodation-copy h2 {
+    margin-left: 0;
+  }
+
+  .accommodation-copy h2 {
+    font-size: 48px;
+  }
+
+  .accommodation-types {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 8px;
+  }
+
+  .accommodation-types > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .accommodation-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .accommodation-card {
+    height: 145px;
+  }
+
+  .accommodation-slogan {
+    gap: 10px;
+    font-size: 23px;
+  }
+
+  .accommodation-slogan span {
+    width: 10%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accommodation-card img {
+    transition: none;
+  }
+}
+.accommodation-title-leaf {
+  position: absolute;
+  right: calc(100% + 18px);
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9bc83d;
+  font-size: 0.8em;
+  filter: drop-shadow(0 0 10px rgba(139, 189, 50, 0.35));
+}

@@ -1,0 +1,421 @@
+﻿.events-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 65px 5% 35px;
+  background: #1d2819;
+  color: #f3f0e7;
+  overflow: hidden;
+}
+
+.events-hero {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 45px;
+  align-items: center;
+  max-width: 1450px;
+  margin: 0 auto 45px;
+}
+
+.events-copy {
+  padding: 15px 0;
+}
+
+.events-title-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #c4a96a;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.events-title-label span {
+  width: 35px;
+  height: 1px;
+  background: #c4a96a;
+}
+
+.events-copy h2 {
+  position: relative;
+  margin: 0 0 20px;
+  color: #f5f0df;
+  font-size: clamp(38px, 4vw, 58px);
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.events-title-leaf {
+  margin-right: 12px;
+  color: #9bc83d;
+  font-size: 0.7em;
+}
+
+.events-copy > p {
+  color: #d2d2c4;
+  font-size: 17px;
+  line-height: 1.9;
+  margin: 0 0 32px;
+}
+
+.events-copy > p strong {
+  color: #d5b978;
+  font-weight: 600;
+}
+
+.events-categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 590px;
+}
+
+.events-category {
+  text-align: center;
+  color: #e8e4d6;
+}
+
+.events-category > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 10px;
+  border: 1px solid #a68b53;
+  border-radius: 50%;
+  font-size: 23px;
+  background: #293823;
+}
+
+.events-category p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.events-hero-image {
+  width: 100%;
+  min-height: 320px;
+  height: 100%;
+  border-radius: 5px;
+  background-image: linear-gradient(90deg, #1d28191a, transparent), url('/images/events/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 12px 35px #00000045;
+}
+
+.events-lower {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 285px;
+  gap: 28px;
+  max-width: 1450px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.event-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #f0eee4;
+  color: #283321;
+  border-radius: 5px;
+  box-shadow: 0 8px 22px #00000030;
+}
+
+.event-card > img {
+  display: block;
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+}
+
+.event-card-content {
+  position: relative;
+  padding: 18px 17px 20px;
+}
+
+.event-date {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 13px;
+  color: #65734b;
+}
+
+.event-date > span {
+  font-size: 21px;
+}
+
+.event-date div {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.event-date strong {
+  font-size: 20px;
+  color: #39492d;
+}
+
+.event-date small {
+  font-size: 12px;
+}
+
+.event-card h3 {
+  margin: 0 0 9px;
+  font-size: 19px;
+  color: #34432b;
+}
+
+.event-card-content > p {
+  min-height: 48px;
+  margin: 0 0 15px;
+  color: #6b6b5d;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.event-detail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #667b42;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap 0.25s ease;
+}
+
+.event-detail-link:hover {
+  gap: 16px;
+}
+
+.upcoming-events {
+  padding: 23px 20px;
+  background: #293823;
+  border: 1px solid #526044;
+  border-radius: 5px;
+  color: #f1eddf;
+}
+
+.upcoming-events h3 {
+  margin: 0 0 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #64704f;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.upcoming-events h3 span {
+  margin-right: 7px;
+  color: #a9c56c;
+}
+
+.upcoming-event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.upcoming-event {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.upcoming-event-dot {
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: #c5a45f;
+}
+
+.upcoming-event p {
+  margin: 0;
+  color: #d1d4c5;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.upcoming-event p strong {
+  color: #d8bd7d;
+  font-size: 13px;
+}
+
+.all-events-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #64704f;
+  color: #d9c28c;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.events-slogan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin: 38px auto 0;
+  color: #d3bd86;
+  font-size: 17px;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.events-slogan span {
+  width: 55px;
+  height: 1px;
+  background: #a68b53;
+}
+
+@media (max-width: 1100px) {
+  .events-lower {
+    grid-template-columns: 1fr;
+  }
+
+  .upcoming-events {
+    display: block;
+  }
+}
+
+@media (max-width: 800px) {
+  .events-section {
+    padding: 45px 5% 30px;
+  }
+
+  .events-hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .events-hero-image {
+    min-height: 250px;
+  }
+
+  .events-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .events-categories {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 22px;
+  }
+
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-card > img {
+    height: 190px;
+  }
+
+  .events-slogan {
+    gap: 10px;
+    font-size: 13px;
+  }
+
+  .events-slogan span {
+    width: 25px;
+  }
+}
+
+
+/* Etkinlik kartları - fotoğraf üzerine metin */
+.event-card {
+  position: relative;
+  height: 310px;
+  background: #1d2819;
+  border: 1px solid #9a884c;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.event-card > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.event-card:hover > img {
+  transform: scale(1.04);
+}
+
+.event-card-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+  color: #fff;
+  background: linear-gradient(
+    to top,
+    rgba(15, 23, 12, 0.98) 0%,
+    rgba(15, 23, 12, 0.82) 38%,
+    transparent 78%
+  );
+}
+
+.event-card h3 {
+  color: #fff;
+  font-size: 18px;
+}
+
+.event-card-content > p {
+  color: #e5e2d5;
+  min-height: auto;
+  margin-bottom: 12px;
+}
+
+.event-detail-link {
+  color: #d9bd79;
+  align-self: flex-end;
+}
+
+@media (max-width: 540px) {
+  .event-card {
+    height: 310px;
+  }
+}
+
+/* Etkinlik fotoğraflarının oranını düzelt */
+.event-card > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Fotoğraf ve metin arasında yumuşak geçiş */
+.event-card-content {
+  background: linear-gradient(
+    to bottom,
+    transparent 15%,
+    rgba(15, 23, 12, 0.35) 38%,
+    rgba(15, 23, 12, 0.96) 72%,
+    rgba(15, 23, 12, 0.99) 100%
+  );
+}
