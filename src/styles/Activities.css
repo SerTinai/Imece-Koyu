@@ -231,3 +231,85 @@
     transition: none;
   }
 }
+
+
+/* MOBİL FAALİYETLER */
+@media (max-width: 768px) {
+  .activities-section {
+    width: 100%;
+    min-height: auto;
+    padding: 70px 16px 55px;
+    overflow: hidden;
+  }
+
+  .activities-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .activities-heading {
+    text-align: center;
+    width: 100%;
+  }
+
+  .activities-intro {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .activities-intro br {
+    display: none;
+  }
+
+  .activities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+  }
+
+  .activity-card {
+    width: 100%;
+    min-width: 0;
+    height: 230px;
+  }
+
+  .activity-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .activity-info {
+    padding: 12px;
+  }
+
+  .activity-info h3 {
+    font-size: 14px;
+  }
+
+  .activity-info p {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .activities-slogan {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 30px;
+  }
+
+  .activities-next {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .activities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-card {
+    height: 260px;
+  }
+}
